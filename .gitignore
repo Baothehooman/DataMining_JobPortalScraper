@@ -1,0 +1,66 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Data files
+data/
+config/*.pkl
+*.pkl
+*.csv
+*.xlsx
+*.xls
+
+# HTML samples (large files)
+html_samples/**/*_files/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Chrome driver
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
